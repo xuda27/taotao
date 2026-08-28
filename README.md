@@ -1,3 +1,5 @@
+
+
 # taotao商城
 ## day01
   1. spring+springmvc+mybatis整合
@@ -54,7 +56,7 @@
 2. 商品规格参数的添加
 3. 更新商品添加功能
 	- 技术要点：
-		1. 前端参见WEF-INF下jsp相关文件，common.js
+		1. 前端参见WEB-INF下jsp相关文件，common.js
 		2. 后端参见ItemParamServiceImpl.java等
 		3. 查询商品规格参数时，用到了简单的双表连接，用mybatis简单实现：
 	```xml
@@ -502,14 +504,3 @@ public String getItemParamItemById(Long itemId) {
 	1. 通过Cookie取到"TT_CAET"的购物车商品json值
 	2. 如果没有添加商品，则创建CartItem的Pojo，并创建购物车list添加进去；如果有购物车，没有此商品则创建CartItem，添加至购物车；如果购物车中存在此商品，则增加相应数量。
 	3. 删除购物车商品，直接根据itemId查询商品信息，从购物车list中remove该商品的cartItem。
-
-      
-
-  
-
-  
-
-		
-
-
-
